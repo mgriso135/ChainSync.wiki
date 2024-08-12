@@ -12,6 +12,7 @@
 <li>Chosen Framework is: Ethereum + react.js</li>
 <li>Flow is: manufacturer builds a product and adds it to the blockchain. Product can have physical sensors that sends data to the blockchain. Also product have a tag that allows reading real-time info from the blockchain. Manufacturer can sell product to a customer and product can be transported by a carrier. Customer can sell product to another user, and so on, until the disposal.</li>
 </ul>
+<b>Actually we are building a mockup of basic functions in a local blockchain (Ganache)</b>
     <h2>Phase 1: DApp Development and Testing</h2>
     <ul>
         <li>Create a detailed mockup:
@@ -23,7 +24,6 @@
         </li>
         <li>Develop the DApp:
             <ul>
-                <li>Choose framework and smart contract language</li>
                 <li>Build frontend and backend</li>
                 <li>Integrate with ChainSync smart contract</li>
             </ul>
